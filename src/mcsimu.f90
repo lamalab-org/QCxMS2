@@ -390,14 +390,14 @@ contains
          !   end if    
          !end if
 
-         ! we have to subtract the ZPVE from the barrier
-         barriers(j) = barriers(j) - earrho
          ! now add thermal corrections
          if (env%nots) then
             ! no TS search ran, so ts_rrhos was never computed -- use the
             ! raw (reaction-energy-based) barrier without a TS correction
             dgeas = barriers(j)
          else
+            ! we have to subtract the ZPVE from the barrier
+            barriers(j) = barriers(j) - earrho
             dgeas = barriers(j) + (ts_rrhos - start_rrhos)*autoev !
          end if
 
