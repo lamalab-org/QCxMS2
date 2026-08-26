@@ -543,7 +543,7 @@ contains
       write (*, '(a,x,a)') "IEE distribution:", env%edist
       write (*, '(a,1f5.2)') "width of IEE distribution (eimpw) is: ", env%eimpw
       write (*, '(a,1f5.2,x,a)') "energy per atom (ieeatm) is: ", env%ieeatm, "eV"
-      write (*, '(a,1f5.2x,a)') "eimp0 is: ", env%eimp0, "eV"
+      write (*, '(a,1f5.2,x,a)') "eimp0 is: ", env%eimp0, "eV"
 
      if (env%exstates > 0 .and. (.not. (env%tslevel == 'wb97x3c' .or. env%tslevel == 'r2scan3c' .or. env%tslevel == 'pbeh3c'))) then
          write (*, *) "Warning excited states via TD-DFT only possible for DFT functionals"
